@@ -9,7 +9,7 @@ Commands practiced:
 
 - `sudo adduser pranav`
 - `sudo adduser rekha`
-- `sudo passwd jethalal`
+	- `sudo passwd jethalal`
 - `cat /etc/passwd`
 - `whoami`
 - `sudo su rekha`
@@ -113,7 +113,7 @@ on an Ubuntu virtual machine.
 - Practical troubleshooting improves Linux administration skills.
 
 
-## 8. Linux File System Hierarchy (FHS)
+# 8. Linux File System Hierarchy (FHS)
 
 ### Topics Studied
 - Linux File System Hierarchy
@@ -158,4 +158,27 @@ Commands practiced:
 - `/var/log` contains system and application logs.
 - `/usr/bin` contains executable programs.
 - Understanding directories helps with server administration.
+## Git Troubleshooting Practice
 
+### Problem
+My GitHub commits were visible in the repository,
+but they were not appearing on my contribution graph.
+
+### Investigation
+Checked the commit author email using:
+
+`git log -3 --format="%h %an <%ae>"`
+
+Found that recent commits used a different email
+from my GitHub-associated email.
+
+### Solution for Future Commits
+Configured the correct Git email:
+
+`git config user.email "gajulasoumya0311@gmail.com"`
+
+### What I Learned
+- Git commits store author information.
+- Changing Git email does not update old commits.
+- `git push` does not create a new commit.
+- GitHub contributions depend on commit attribution.
